@@ -23,7 +23,7 @@ config/sites/erp-settlement.env
 从网关仓库运行：
 
 ```bash
-cd /Users/kaixin/main/nginx-app
+cd ~/ai/ai-projects/nginx-app
 ./tag.sh
 ```
 
